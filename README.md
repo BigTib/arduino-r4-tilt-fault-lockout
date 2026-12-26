@@ -11,7 +11,7 @@ Tilt-triggered fail-safe lockout and RTC fault logger on Arduino UNO R4 WiFi usi
 **System Block Diagram:**
 <img width="122" height="872" alt="image" src="https://github.com/user-attachments/assets/f9b7687f-4dd1-427c-bc72-133666633390" />
 
-**Schematic:**
+**Schematic (TinkerCAD only has R3 board however R4 was used in project):**
 <img width="2200" height="1700" alt="Tilt Fault Logger" src="https://github.com/user-attachments/assets/1e3a74eb-ab23-4329-824f-0aacc089a784" />
 
 
