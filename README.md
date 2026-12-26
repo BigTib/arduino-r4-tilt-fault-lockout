@@ -16,9 +16,9 @@ Tilt-triggered fail-safe lockout and RTC fault logger on Arduino UNO R4 WiFi usi
 
 
 **FIRMWARE ARCHITECTURE:**
-Armed (When tilt sensor is upright): Servo at 0 degrees, LED Matrix displays check mark
-Tilt Fault (When tilt sensor is not upright): Servo at 180 degrees, LED Matrix displays exclamation mark, internal fault counter increases by one, uses millis() debouncing to filter out small disconnects (like flicks and quick movements)
-Locked Out (Occurs on third tilt fault): Servo at 180 degrees, LED Matrix displays an X, state cannot change even if tilt sensor returns to upright position
+Armed (When tilt sensor is upright): Servo at 0 degrees, LED Matrix displays check mark.
+Tilt Fault (When tilt sensor is not upright): Servo at 180 degrees, LED Matrix displays exclamation mark, internal fault counter increases by one, uses millis() debouncing to filter out small disconnects (like flicks and quick movements).
+Locked Out (Occurs on third tilt fault): Servo at 180 degrees, LED Matrix displays an X, state cannot change even if tilt sensor returns to upright position.
 
 **Sample RTC LOGS**
 Fault Logged at: 2026-12-26T10:50:16
