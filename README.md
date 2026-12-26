@@ -8,8 +8,6 @@ Tilt-triggered fail-safe lockout and RTC fault logger on Arduino UNO R4 WiFi usi
 **GIF of System in action:**
 <img width="226" height="402" alt="AdobeExpress-IMG_39051-ezgifcom-optimize" src="https://github.com/user-attachments/assets/6b4cc966-8310-4bc9-908e-bc9e6801f1b4?raw=true" />
 
-
-
 **System Block Diagram:**
 <img width="122" height="872" alt="image" src="https://github.com/user-attachments/assets/f9b7687f-4dd1-427c-bc72-133666633390" />
 
